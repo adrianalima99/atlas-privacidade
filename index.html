@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Atlas · Política de privacidade</title>
+    <style>
+      :root {
+        --bg: #f7f8f9;
+        --ink: #2b3440;
+        --muted: #8e9bad;
+        --line: #d5d8db;
+        --accent: #4a5b70;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #1f2733;
+          --ink: #d5d8db;
+          --line: #4a5b70;
+          --accent: #8e9bad;
+        }
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font: 16px/1.6 Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
+      }
+      main {
+        max-width: 680px;
+        margin: 0 auto;
+        padding: 48px 24px 64px;
+      }
+      h1 {
+        color: var(--accent);
+        font-size: 28px;
+        margin: 0 0 4px;
+      }
+      h2 {
+        font-size: 18px;
+        margin: 32px 0 8px;
+      }
+      .muted {
+        color: var(--muted);
+      }
+      hr {
+        border: 0;
+        border-top: 1px solid var(--line);
+        margin: 32px 0;
+      }
+      ul {
+        padding-left: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Atlas</h1>
+      <p class="muted">Política de privacidade · atualizada em 2 de dezembro de 2026</p>
+
+      <p>
+        O Atlas é um aplicativo pessoal e privado de organização (tarefas, semana e resumo),
+        usado por uma única pessoa: a própria autora. Ele não é oferecido ao público, não tem
+        cadastro aberto e recusa o acesso de qualquer outra conta.
+      </p>
+
+      <h2>Quais dados o Atlas usa</h2>
+      <ul>
+        <li>Nome, e-mail e foto da conta Google, para identificar a dona no login.</li>
+        <li>
+          Tarefas criadas no app (título, descrição, data, horário, duração, categoria,
+          prioridade e lembrete).
+        </li>
+        <li>
+          Google Agenda: eventos do calendário “Organização”, criado pelo próprio app, e dos
+          calendários que a dona escolher importar. O app lê a lista de calendários apenas para
+          que ela escolha quais importar.
+        </li>
+      </ul>
+
+      <h2>Para que os dados são usados</h2>
+      <p>
+        Exclusivamente para mostrar e sincronizar a agenda da dona entre o app e o Google
+        Agenda. Os dados não são vendidos, compartilhados, usados para publicidade nem para
+        treinar modelos de inteligência artificial.
+      </p>
+
+      <h2>Onde ficam</h2>
+      <p>
+        No aparelho da dona e num banco de dados privado (Supabase), protegido por regras de
+        acesso que só permitem à própria conta ler os seus dados. O token de acesso ao Google
+        fica apenas no servidor e nunca no aparelho.
+      </p>
+
+      <h2>Uso dos dados do Google</h2>
+      <p>
+        O uso e a transferência de informações recebidas das APIs do Google seguem a
+        <a href="https://developers.google.com/terms/api-services-user-data-policy"
+          >Política de dados do usuário dos serviços de API do Google</a
+        >, incluindo os requisitos de uso limitado.
+      </p>
+
+      <h2>Como remover o acesso</h2>
+      <p>
+        O acesso do Atlas à conta Google pode ser revogado a qualquer momento em
+        <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
+        Sair da conta no app apaga os dados guardados no aparelho.
+      </p>
+
+      <hr />
+      <p class="muted">Atlas · uso pessoal</p>
+    </main>
+  </body>
+</html>
